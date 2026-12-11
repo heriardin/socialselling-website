@@ -1,0 +1,18 @@
+# 1) Pengalihan socialselling-id.netlify.app -> socialselling.id DIMATIKAN dulu.
+#    Aktifkan lagi (hapus tanda # di 2 baris bawah) SETELAH domain socialselling.id terhubung ke Netlify.
+# https://socialselling-id.netlify.app/*  https://socialselling.id/:splat  301!
+# http://socialselling-id.netlify.app/*   https://socialselling.id/:splat  301!
+
+# 2) URL lama dari situs Notion/Super -> halaman baru (menjaga peringkat Google)
+/konsultasi-gratis                    /konsultasi/      301
+/contact                              /konsultasi/      301
+/ai-crm-pipeline                      /#ai-crm          301
+/geo-ai-search-authority              /#geo             301
+/services                             /#layanan         301
+/branding-marketing                   /#layanan         301
+/membangun-website                    /#layanan         301
+/performance-marketing                /#layanan         301
+/crm-customer-relationship-management /#layanan         301
+/projects-socialselling               /#studi-kasus     301
+/bedah-tantangan-strategi             /#studi-kasus     301
+/bedah-tantangan-strategi-lengkap     /#studi-kasus     301
