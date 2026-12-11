@@ -1,7 +1,7 @@
 # 1) Alamat sementara Netlify -> domain utama (hindari konten ganda di Google)
-#    Ganti "socialselling" jika nama situs Anda di Netlify berbeda.
-https://socialselling.netlify.app/*  https://socialselling.id/:splat  301!
-http://socialselling.netlify.app/*   https://socialselling.id/:splat  301!
+#    Ganti "socialselling-id" jika nama situs Anda di Netlify berbeda.
+https://socialselling-id.netlify.app/*  https://socialselling.id/:splat  301!
+http://socialselling-id.netlify.app/*   https://socialselling.id/:splat  301!
 
 # 2) URL lama dari situs Notion/Super -> halaman baru (menjaga peringkat Google)
 /konsultasi-gratis                    /konsultasi/      301
